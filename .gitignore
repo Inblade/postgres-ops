@@ -1,0 +1,13 @@
+# Secrets / local overrides
+*.local.conf
+.env
+
+# Dumps and logs
+*.dump
+*.sql.gz
+*.log
+
+# Editor / OS
+.DS_Store
+*.swp
+*~
